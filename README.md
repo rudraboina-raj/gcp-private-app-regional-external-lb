@@ -234,6 +234,7 @@ Delegate the domain to Google in GoDaddy:
 
 ## Step 8 — Validate
 
+
 By IP (before DNS):
 - Open http://<LB_IP>/
 - Open http://<LB_IP>/health  → should return ok
